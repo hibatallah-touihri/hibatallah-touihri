@@ -1,16 +1,20 @@
-## Hi there 👋
+# Bonjour, je suis Hibatallah 👋
 
-<!--
-**hibatallah-touihri/hibatallah-touihri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante en 2ème année de **Licence Business Computing (BIS)** à l'**ESEN**, en Tunisie.
+Mon objectif : devenir **Business Analyst**, c'est-à-dire faire le lien entre le métier et l'informatique.
 
-Here are some ideas to get you started:
+## Ce que je sais faire
+- **SQL (Oracle)** : jointures, sous-requêtes
+- **UML** : diagrammes de classes et de séquence
+- **Java** : programmation orientée objet (en cours d'apprentissage)
+- **HTML, CSS, JavaScript** (en cours d'apprentissage)
+- **Langage C** : bases
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Mes projets
+Voir mes dépôts épinglés ci-dessous.
+
+## Ce que je cherche
+Un stage d'initiation pour l'été 2027, dans une ESN ou un service informatique.
+
+## Me contacter
+[LinkedIn](www.linkedin.com/in/hibatallah-touihri-709418254)
